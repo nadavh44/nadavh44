@@ -1,30 +1,85 @@
+<div align="center">
+
 # Hi, I'm Nadav Harari 👋
 
-Junior DevOps Engineer with hands-on experience in AWS, Terraform, Docker, Kubernetes, Amazon EKS and secure CI/CD pipelines.
+### Junior DevOps Engineer
 
-## 🚀 Featured Projects
+**DevSecOps Graduate • B.A. in Psychology (UX/UI Specialization)**
 
-### NameGen DevOps Platform
-Provisioned AWS infrastructure using Terraform and deployed a containerized application to Amazon EKS Auto Mode with GitHub Actions and GitHub OIDC.
+☁️ Cloud • DevOps • Infrastructure as Code • Kubernetes
 
-### Pac-Man DevOps Platform
-Built an end-to-end CI/CD pipeline for a containerized application using Docker, Amazon ECR, Kubernetes and GitHub Actions.
+<p>
+  <a href="https://www.linkedin.com/in/www.linkedin.com/in/nadav-harari-1aa5751b1
+/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:Nadavh44@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-## 🛠 Tech Stack
+</div>
 
-- AWS
-- Terraform
-- Docker
-- Kubernetes
-- GitHub Actions
-- GitHub OIDC
-- Linux
-- Bash
-- Git
-- Python (Basic)
+---
 
-📫 Email: Nadavh44@gmail.com
+# 🚀 Featured Projects
 
-🔗 LinkedIn: (שים כאן קישור)
+## 🌐 NameGen DevOps Platform
 
-💻 GitHub: https://github.com/nadavh44
+End-to-end DevSecOps project focused on Infrastructure as Code, secure CI/CD and Kubernetes deployment on AWS.
+
+### Highlights
+
+- Provisioned AWS infrastructure using Terraform
+- Built secure CI/CD pipelines with GitHub Actions and GitHub OIDC
+- Deployed applications to Amazon EKS Auto Mode
+- Managed Kubernetes Deployments, StatefulSets and Persistent Storage
+- Integrated Amazon ECR for container image management
+
+🔗 Repository: https://github.com/nadavh44/namegen-devops-project
+
+---
+
+## 🎮 Pac-Man DevOps Platform
+
+End-to-end deployment of a containerized application on Amazon EKS with automated CI/CD.
+
+### Highlights
+
+- Containerized application using Docker
+- Automated Build, Push and Deployment with GitHub Actions
+- Deployed workloads to Amazon EKS Auto Mode
+- Configured MongoDB StatefulSet with Amazon EBS Persistent Storage
+- Implemented secure authentication using GitHub OIDC and IAM Roles
+
+🔗 Repository: https://github.com/nadavh44/pacman-devops-project
+
+---
+
+# 🛠 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,python,linux,bash,git,github"/>
+
+</p>
+
+---
+
+# 📚 Currently Learning
+
+- AWS Architecture
+- Kubernetes Administration
+- Terraform Best Practices
+- CI/CD Automation
+- DevSecOps
+
+---
+
+# 📫 Contact
+
+📧 **Email:** Nadavh44@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN/
+
+🐙 **GitHub:** https://github.com/nadavh44
