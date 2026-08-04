@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Nadav Harari 👋
 
-<!--
-**nadavh44/nadavh44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior DevOps Engineer with hands-on experience in AWS, Terraform, Docker, Kubernetes, Amazon EKS and secure CI/CD pipelines.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### NameGen DevOps Platform
+Provisioned AWS infrastructure using Terraform and deployed a containerized application to Amazon EKS Auto Mode with GitHub Actions and GitHub OIDC.
+
+### Pac-Man DevOps Platform
+Built an end-to-end CI/CD pipeline for a containerized application using Docker, Amazon ECR, Kubernetes and GitHub Actions.
+
+## 🛠 Tech Stack
+
+- AWS
+- Terraform
+- Docker
+- Kubernetes
+- GitHub Actions
+- GitHub OIDC
+- Linux
+- Bash
+- Git
+- Python (Basic)
+
+📫 Email: Nadavh44@gmail.com
+
+🔗 LinkedIn: (שים כאן קישור)
+
+💻 GitHub: https://github.com/nadavh44
