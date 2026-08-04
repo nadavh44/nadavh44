@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Nadav Harari 👋
+# Hi, I'm Nadav 👋
 
 ### Junior DevOps Engineer
 
