@@ -2,7 +2,7 @@
 
 # Hi, I'm Nadav 👋
 
-### Junior DevOps Engineer
+### DevOps Engineer
 
 **DevSecOps Graduate • B.A. in Psychology (UX/UI Specialization)**
 
