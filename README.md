@@ -9,8 +9,7 @@
 ☁️ Cloud • DevOps • Infrastructure as Code • Kubernetes
 
 <p>
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/nadav-harari-1aa5751b1
-/">
+  <a href="https://www.linkedin.com/in/nadav-harari-1aa5751b1/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:Nadavh44@gmail.com">
@@ -80,6 +79,6 @@ End-to-end deployment of a containerized application on Amazon EKS with automate
 
 📧 **Email:** Nadavh44@gmail.com
 
-💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN/
+💼 **LinkedIn:** https://www.linkedin.com/in/nadav-harari-1aa5751b1/
 
 🐙 **GitHub:** https://github.com/nadavh44
